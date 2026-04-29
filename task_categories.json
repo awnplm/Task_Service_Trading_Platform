@@ -1,0 +1,40 @@
+{
+  "taskCategories": [
+    {
+      "id": 1,
+      "name": "PPT设计美化",
+      "description": "提供PPT设计、美化、排版等服务",
+      "type": 0
+    },
+    {
+      "id": 2,
+      "name": "代码编写优化",
+      "description": "提供程序代码编写、优化、调试等服务",
+      "type": 0
+    },
+    {
+      "id": 3,
+      "name": "家电维修",
+      "description": "提供各类家用电器维修服务",
+      "type": 1
+    },
+    {
+      "id": 4,
+      "name": "快递代取",
+      "description": "提供校园内快递代取服务",
+      "type": 1
+    },
+    {
+      "id": 5,
+      "name": "文档翻译",
+      "description": "提供中英文文档翻译服务",
+      "type": 0
+    },
+    {
+      "id": 6,
+      "name": "摄影服务",
+      "description": "提供证件照、形象照等摄影服务",
+      "type": 1
+    }
+  ]
+} 

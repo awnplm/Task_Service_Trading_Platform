@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>消息中心测试页面</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 20px;
+      background-color: #f5f7fa;
+    }
+    
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      background-color: white;
+      padding: 20px;
+      border-radius: 4px;
+      box-shadow: 0 2px 12px 0 rgba(0,0,0,0.1);
+    }
+    
+    h1 {
+      color: #409EFF;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    
+    .message-list {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+    
+    .message-card {
+      border: 1px solid #EBEEF5;
+      border-radius: 4px;
+      padding: 15px;
+      background-color: white;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    
+    .message-header {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 10px;
+      border-bottom: 1px solid #EBEEF5;
+      padding-bottom: 10px;
+    }
+    
+    .message-body {
+      padding: 10px 0;
+      line-height: 1.5;
+    }
+    
+    .message-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px solid #EBEEF5;
+    }
+    
+    .message-tag {
+      background-color: #f0f9eb;
+      color: #67c23a;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 12px;
+    }
+    
+    .message-btn {
+      background-color: #409EFF;
+      color: white;
+      border: none;
+      padding: 5px 10px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    
+    .message-btn:hover {
+      background-color: #337ecc;
+    }
+    
+    .action-bar {
+      margin-top: 20px;
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+    }
+    
+    button {
+      background-color: #67c23a;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    
+    button.back {
+      background-color: #909399;
+    }
+    
+    button:hover {
+      opacity: 0.9;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>消息中心测试页面</h1>
+    
+    <div class="message-list">
+      <div class="message-card">
+        <div class="message-header">
+          <strong>系统通知</strong>
+          <span>2023-05-27 10:00</span>
+        </div>
+        <div class="message-body">
+          欢迎使用集合互助平台！这是一条系统通知消息。
+        </div>
+        <div class="message-footer">
+          <span class="message-tag">系统</span>
+          <button class="message-btn" onclick="alert('已标记为已读')">标记已读</button>
+        </div>
+      </div>
+      
+      <div class="message-card">
+        <div class="message-header">
+          <strong>任务提醒</strong>
+          <span>2023-05-27 14:30</span>
+        </div>
+        <div class="message-body">
+          您发布的任务"帮忙搬家"已被接受。
+        </div>
+        <div class="message-footer">
+          <span class="message-tag">任务</span>
+          <button class="message-btn" onclick="alert('查看详情')">查看详情</button>
+        </div>
+      </div>
+      
+      <div class="message-card">
+        <div class="message-header">
+          <strong>张三</strong>
+          <span>2023-05-27 16:45</span>
+        </div>
+        <div class="message-body">
+          您好，我想咨询一下您发布的服务详情。
+        </div>
+        <div class="message-footer">
+          <span class="message-tag">消息</span>
+          <button class="message-btn" onclick="alert('回复')">回复</button>
+        </div>
+      </div>
+    </div>
+    
+    <div class="action-bar">
+      <button onclick="window.location.reload()">刷新页面</button>
+      <button class="back" onclick="window.history.back()">返回上一页</button>
+    </div>
+  </div>
+
+  <script>
+    // 页面加载完成时的处理
+    document.addEventListener('DOMContentLoaded', function() {
+      console.log('消息中心测试页面已加载');
+    });
+  </script>
+</body>
+</html> 

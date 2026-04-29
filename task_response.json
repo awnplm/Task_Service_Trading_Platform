@@ -1,0 +1,19 @@
+{
+  "code": 200,
+  "message": "任务发布成功，等待审核",
+  "data": {
+    "id": 10001,
+    "title": "PPT设计与美化",
+    "description": "需要设计一份20页左右的商业提案PPT，要求美观大方，内容已经准备好，主要需要设计和排版优化。",
+    "publisherId": 1001,
+    "accepterId": null,
+    "price": 150.00,
+    "taskType": 0,
+    "taskCategory": 1,
+    "status": 0,
+    "deadline": "2023-07-15T18:00:00.000Z",
+    "address": null,
+    "createTime": "2023-06-20T09:15:30.000Z",
+    "updateTime": "2023-06-20T09:15:30.000Z"
+  }
+} 

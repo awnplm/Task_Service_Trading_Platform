@@ -1,0 +1,40 @@
+{
+  "serviceCategories": [
+    {
+      "id": 1,
+      "name": "设计创意",
+      "description": "提供平面设计、UI设计、创意设计等服务",
+      "type": 0
+    },
+    {
+      "id": 2,
+      "name": "学术指导",
+      "description": "提供论文写作、学术研究指导等服务",
+      "type": 0
+    },
+    {
+      "id": 3,
+      "name": "技术开发",
+      "description": "提供软件开发、网站建设、小程序开发等服务",
+      "type": 0
+    },
+    {
+      "id": 4,
+      "name": "教育培训",
+      "description": "提供各类学科辅导、技能培训等服务",
+      "type": 1
+    },
+    {
+      "id": 5,
+      "name": "生活服务",
+      "description": "提供家政、搬运、代购等生活服务",
+      "type": 1
+    },
+    {
+      "id": 6,
+      "name": "维修服务",
+      "description": "提供电子设备、家具等维修服务",
+      "type": 1
+    }
+  ]
+} 
